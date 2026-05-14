@@ -1,0 +1,7 @@
+version: "3.9"
+
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./output:/app/output

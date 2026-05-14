@@ -1,0 +1,21 @@
+{
+  "run_id": "f3b07a44-ba68-473b-bcec-58d4b6b1ccb2",
+  "run_timestamp": "2026-05-14T05:37:05Z",
+  "pipeline_version": "1.0.0",
+  "adviser_count": 25,
+  "flagged_adviser_count": 25,
+  "quarantine_claim_count": 3,
+  "quarantine_rate_pct": 10.71,
+  "total_disclosed_gbp": 83240.0,
+  "issue_counts": {
+    "BLOCKING": 0,
+    "CRITICAL": 1,
+    "WARNING": 2,
+    "INFO": 0
+  },
+  "source_hashes": {
+    "registry": "d367703d513100bb",
+    "engagements": "d638c0aae4fcb038",
+    "claims": "7861a722e1dec175"
+  }
+}

@@ -1,0 +1,4 @@
+claim_id,engagement_ref,adviser_ref,claim_date,claim_category,amount_gbp,row_type,submitted_by,adviser_id_normalized
+CLM-083,ENG-015,A-00026,2025-03-10,HOSPITALITY,250.0,LINE_ITEM,Emma Wilson,ADV-026
+CLM-084,ENG-022,A-00027,2025-03-26,TRAVEL,310.0,LINE_ITEM,Mark Davies,ADV-027
+CLM-085,ENG-030,A-00028,2025-04-16,HOSPITALITY,275.0,LINE_ITEM,Liam Thompson,ADV-028

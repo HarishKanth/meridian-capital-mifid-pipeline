@@ -1,0 +1,36 @@
+engagement_id,engagement_date,adviser_id,adviser_name,engagement_type,agreed_fee_gbp,crm_recorded_total_gbp,concur_claims_total_gbp,crm_concur_delta_gbp,mismatch_exceeds_threshold,status
+ENG-001,2025-01-10,ADV-001,Sarah Mitchell,Product Roadshow,1500,2100,600.0,1500.0,True,Completed
+ENG-002,2025-01-14,ADV-004,Pierre Dubois,Advisory Panel,2000,2800,800.0,2000.0,True,Completed
+ENG-003,2025-01-17,ADV-003,Elena Richter,Due Diligence Session,1800,2400,600.0,1800.0,True,Completed
+ENG-004,2025-01-22,ADV-005,Marco Ferretti,Product Roadshow,1200,1750,550.0,1200.0,True,Completed
+ENG-005,2025-01-28,ADV-002,James Holloway,Investment Conference,2500,3200,700.0,2500.0,True,Completed
+ENG-006,2025-02-04,ADV-006,Priya Sharma,Product Roadshow,1500,2050,550.0,1500.0,True,Completed
+ENG-007,2025-02-07,ADV-007,Thomas Klein,Advisory Panel,2000,2900,900.0,2000.0,True,Completed
+ENG-008,2025-02-11,ADV-008,Anne Leclerc,Due Diligence Session,1800,2500,700.0,1800.0,True,Completed
+ENG-009,2025-02-14,ADV-009,Robert Walsh,Product Roadshow,1200,1800,600.0,1200.0,True,Completed
+ENG-010,2025-02-19,ADV-010,Claudia Bauer,Advisory Panel,2000,2700,700.0,2000.0,True,Completed
+ENG-011,2025-02-21,ADV-011,Luca Marino,Investment Conference,2500,3300,800.0,2500.0,True,Completed
+ENG-012,2025-02-25,ADV-012,Hannah Clarke,Due Diligence Session,1800,2400,600.0,1800.0,True,Completed
+ENG-013,2025-03-03,ADV-013,François Martin,Product Roadshow,1500,2100,600.0,1500.0,True,Completed
+ENG-014,2025-03-06,ADV-014,Stefan Vogel,Advisory Panel,2000,2900,900.0,2000.0,True,Completed
+ENG-015,2025-03-10,ADV-015,Sofia Conti,Product Roadshow,1200,1850,650.0,1200.0,True,Completed
+ENG-016,2025-03-12,ADV-016,Michael Barrett,Due Diligence Session,1000,1400,800.0,600.0,True,Completed
+ENG-017,2025-03-14,ADV-017,Ingrid Hansen,Product Roadshow,1500,2100,600.0,1500.0,True,Completed
+ENG-018,2025-03-17,ADV-018,Carlos Mendez,Advisory Panel,2000,2750,750.0,2000.0,True,Completed
+ENG-019,2025-03-19,ADV-019,Natalie Brewer,Due Diligence Session,1800,2450,650.0,1800.0,True,Completed
+ENG-020,2025-03-21,ADV-020,David Okonkwo,Product Roadshow,1200,1750,550.0,1200.0,True,Completed
+ENG-021,2025-03-24,ADV-021,Marie-Claire Fontaine,Investment Conference,2000,2000,600.0,1400.0,True,Completed
+ENG-022,2025-03-26,ADV-022,Andreas Weiss,Product Roadshow,1500,2200,700.0,1500.0,True,Completed
+ENG-023,2025-03-28,ADV-023,Isabella Romano,Advisory Panel,2000,2800,800.0,2000.0,True,Completed
+ENG-024,2025-04-02,ADV-024,Fiona Campbell,Due Diligence Session,800,900,400.0,500.0,True,Completed
+ENG-025,2025-04-04,ADV-025,Jean-Paul Moreau,Product Roadshow,1500,2050,550.0,1500.0,True,Completed
+ENG-026,2025-04-07,ADV-001,Sarah Mitchell,Product Roadshow,1500,2100,600.0,1500.0,True,Completed
+ENG-027,2025-04-09,ADV-004,Pierre Dubois,Advisory Panel,2000,2900,900.0,2000.0,True,Completed
+ENG-028,2025-04-11,ADV-002,James Holloway,Due Diligence Session,1800,2500,700.0,1800.0,True,Completed
+ENG-029,2025-04-14,ADV-003,Elena Richter,Investment Conference,1500,2800,2000.0,800.0,True,Completed
+ENG-030,2025-04-16,ADV-005,Marco Ferretti,Product Roadshow,1200,1900,700.0,1200.0,True,Completed
+ENG-031,2025-04-18,ADV-009,Robert Walsh,Due Diligence Session,1800,2400,600.0,1800.0,True,Completed
+ENG-032,2025-04-22,ADV-010,Claudia Bauer,Product Roadshow,1200,1900,700.0,1200.0,True,Completed
+ENG-033,2025-04-24,ADV-008,Anne Leclerc,Advisory Panel,1500,1700,600.0,1100.0,True,Completed
+ENG-034,2025-04-28,ADV-015,Sofia Conti,Product Roadshow,1500,2100,600.0,1500.0,True,Completed
+ENG-035,2025-04-30,ADV-020,David Okonkwo,Due Diligence Session,1800,2550,750.0,1800.0,True,Completed

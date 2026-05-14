@@ -1,0 +1,15 @@
+run_id:              f3b07a44-ba68-473b-bcec-58d4b6b1ccb2
+pipeline_version:    1.0.0
+run_timestamp:       2026-05-14T05:37:05Z
+source_registry:     C:\Users\Admin\Downloads\DE Finserv Use Case - MERIDIAN CAPITAL_DE\adviser_registry.csv
+source_engagements:  C:\Users\Admin\Downloads\DE Finserv Use Case - MERIDIAN CAPITAL_DE\engagements.csv
+source_claims:       C:\Users\Admin\Downloads\DE Finserv Use Case - MERIDIAN CAPITAL_DE\claims.csv
+hash_registry:       d367703d513100bb
+hash_engagements:    d638c0aae4fcb038
+hash_claims:         7861a722e1dec175
+adviser_rows:        25
+flagged_advisers:    25
+quarantine_claims:   3
+total_disclosed_gbp: 83240.00
+blocking_issues:     0
+critical_issues:     1
